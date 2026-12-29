@@ -50,3 +50,7 @@ public/
 ## Tech stack
 
 HTML5, CSS3 and vanilla JavaScript (ES6). Google Fonts are the only external resource.
+
+## License
+
+The code is released under the [MIT License](LICENSE).
